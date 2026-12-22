@@ -63,7 +63,7 @@ No cloud servers. No subscriptions. No third-party services. Just your PC, your 
 ### 1. Clone or download this repository
 
 ```bash
-git clone https://github.com/yourusername/mt5-to-telegram-signals.git
+git clone https://github.com/HamayounAzad/Signal-Bridge-
 cd mt5-to-telegram-signals
 ```
 
