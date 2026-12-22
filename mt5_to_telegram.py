@@ -21,8 +21,8 @@ import MetaTrader5 as mt5
 import requests
 
 # ----------------------------- CONFIG ---------------------------------
-TELEGRAM_BOT_TOKEN = "8935973701:AAHMNuKa6zi4Eebgc6e_xunYLlvFIfabcNk"
-TELEGRAM_CHAT_ID = "@AzadSignal010"  # or numeric chat id like -1001234567890
+TELEGRAM_BOT_TOKEN = "place-your-bot-tokken" #replace it with your own Bot Tokken
+TELEGRAM_CHAT_ID = "@your-channel"  # or numeric chat id like -1001234567890
 
 POLL_INTERVAL_SECONDS = 2      # how often to check MT5 for new trades
 MAGIC_NUMBER_FILTER: Optional[int] = None  # set to only watch one EA, or None for all
